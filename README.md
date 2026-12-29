@@ -1,5 +1,5 @@
 # nuco
-Ther is a new and better version of this program: [newco](git@github.com:miree/newco.git)
+Ther is a new and better version of this program: [newco](https://github.com/miree/newco)
 Relativistic two-body open orbit simulation. Calculates electrical nuclear Coulomb excitation cross sections. Written in Dlang.
 
 # Requirements
